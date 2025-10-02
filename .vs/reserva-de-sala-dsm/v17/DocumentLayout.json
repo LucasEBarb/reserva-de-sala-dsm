@@ -1,12 +1,173 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\aluno\\cofre\\3.resources\\aula-git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\aluno\\cofre\\3.resources\\aula-git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\aluno\\cofre\\3.resources\\aula-git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Migrations\\20251002001724_CriandoEntidadeUsuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:reserva-de-sala-dsm\\Migrations\\20251002001724_CriandoEntidadeUsuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\aluno\\cofre\\3.resources\\aula-git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\aluno\\cofre\\3.resources\\aula-git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\aluno\\cofre\\3.resources\\aula-git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\data\\bancocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\data\\bancocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Migrations\\20251001234727_CriacaoDoBanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:reserva-de-sala-dsm\\Migrations\\20251001234727_CriacaoDoBanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\aluno\\cofre\\3.resources\\aula-git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6E3743D-E7D1-4147-B551-F0E046CC7AFB}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T00:27:34.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BancoContext.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Data\\BancoContext.cs",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Data\\BancoContext.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Data\\BancoContext.cs",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Data\\BancoContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T23:07:55.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T00:20:39.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251002001724_CriandoEntidadeUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Migrations\\20251002001724_CriandoEntidadeUsuario.cs",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Migrations\\20251002001724_CriandoEntidadeUsuario.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Migrations\\20251002001724_CriandoEntidadeUsuario.cs",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Migrations\\20251002001724_CriandoEntidadeUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T00:17:24.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Models\\Usuario.cs",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T23:57:37.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Program.cs",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Program.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Program.cs",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T23:10:49.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "reserva-de-sala-dsm",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj",
+              "ToolTip": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj",
+              "RelativeToolTip": "reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T23:02:54.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251001234727_CriacaoDoBanco.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Migrations\\20251001234727_CriacaoDoBanco.cs",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Migrations\\20251001234727_CriacaoDoBanco.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Migrations\\20251001234727_CriacaoDoBanco.cs",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Migrations\\20251001234727_CriacaoDoBanco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T23:47:27.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\appsettings.json",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\appsettings.json",
+              "ToolTip": "C:\\Users\\Aluno\\Cofre\\3.Resources\\Aula-Git\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\appsettings.json",
+              "RelativeToolTip": "reserva-de-sala-dsm\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-01T23:31:29.981Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
